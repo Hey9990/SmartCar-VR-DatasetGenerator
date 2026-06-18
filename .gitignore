@@ -1,0 +1,34 @@
+# Windows
+Thumbs.db
+Desktop.ini
+*.lnk
+
+# Logs
+*.log
+*.txt.bak
+
+# Temporary files
+*.tmp
+*.temp
+~$*
+
+# User data
+camera_index_out.txt
+
+# Build artifacts
+*.o
+*.obj
+*.exe.bak
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# Git
+.git/
+
+# 其他文档
+视频标题方案.md
+视频录制口稿.md
+项目交付总结.md
