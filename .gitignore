@@ -28,7 +28,8 @@ camera_index_out.txt
 # Git
 .git/
 
-# 其他文档
+# 内部文档（不上传）
 视频标题方案.md
 视频录制口稿.md
 项目交付总结.md
+CSDN文章.md

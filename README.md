@@ -247,9 +247,18 @@ A: 可以结合录屏软件（如 OBS）或编写脚本调用截图 API。未来
 
 ---
 
+## 📚 参考文档
+
+- **[使用说明](doc/使用说明.md)**：详细的安装配置和使用教程
+- **[更新日志](doc/CHANGELOG.md)**：版本历史和功能演变
+- **[贡献指南](doc/CONTRIBUTING.md)**：如何参与项目开发
+- **[技术文档](doc/技术文档.txt)**：技术实现细节和改动说明
+
+---
+
 ## 🤝 贡献指南
 
-欢迎提交 Issue 和 Pull Request！
+欢迎提交 Issue 和 Pull Request！详见 [贡献指南](doc/CONTRIBUTING.md)。
 
 ### 开发环境
 
